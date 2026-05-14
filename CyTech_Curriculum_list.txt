@@ -1,0 +1,77 @@
+Ⅰ. 開発の土台・環境構築フェーズ（計 40時間）
+STEP 1：IT基礎
+所要時間 (required_time)： 10時間
+学習内容： IT業界の全体像、プログラミング思考、報連相・コミュニケーションの重要性
+テスト： 全15問のIT基礎振り返りテスト
+STEP 2：環境構築・エディタ導入
+所要時間 (required_time)： 5時間
+学習内容： AI搭載コードエディタ「Cursor」の機能理解とインストール
+STEP 3：Docker基礎
+所要時間 (required_time)： 10時間
+学習内容： コンテナ技術の概念、Dockerfile、Image、Containerの関係性
+STEP 4：Docker Desktopの準備
+所要時間 (required_time)： 10時間
+学習内容： Windows（WSL2連携）/Mac環境へのDocker Desktopセットアップ
+STEP 5：Docker基本コマンド
+所要時間 (required_time)： 5時間
+学習内容： pull, images, run, ps などの基礎コマンド操作演習
+
+Ⅱ. チーム開発の標準スキル・フロントエンドフェーズ（計 75時間）
+STEP 6：Git & GitHub
+所要時間 (required_time)： 25時間
+学習内容： バージョン管理、リポジトリ作成、ブランチ分割、プルリクエスト（PR）作成
+テスト（STEP2テスト）： GitHubへの初コミット＆PR作成実技テスト（test_exist = TRUE）
+STEP 7：HTML & CSS 基礎
+所要時間 (required_time)： 25時間
+学習内容： セマンティックHTML（構造化）、CSS装飾、ボックスモデル（margin/paddingの違い）
+テスト（STEP3テスト）： HTML/CSSを用いた「カフェサイト」作成・提出（test_exist = TRUE）
+STEP 8：JavaScript 基礎
+所要時間 (required_time)： 25時間
+学習内容： デベロッパーツール（デバッグ）、DOM操作、フロントエンド・バリデーション
+テスト（STEP5テスト）： 入力制御、背景色トグル、テーブル行の動的追加・削除実装（test_exist = TRUE）
+
+Ⅲ. サーバーサイド・データベース・応用統合フェーズ（計 200時間）
+STEP 9：PHP 基礎
+所要時間 (required_time)： 35時間
+学習内容： 基礎構文、オブジェクト指向（クラス、コンストラクタ）、バリデーション
+テスト（STEP4テスト）： 入力フォーム（form.php）と正規表現による確認画面（confirm.php）作成（test_exist = TRUE）
+STEP 10：総合応用（中間テスト）
+所要時間 (required_time)： 35時間
+学習内容： HTML/CSS、PHP、JavaScriptをフル活用した3画面フォームの実装
+テスト内容： 必須入力チェック（JS制御）、confirm関数ダイアログ、ループ背景色ボタン（test_exist = TRUE）
+STEP 11：データベース & SQL
+所要時間 (required_time)： 40時間
+学習内容： DDL（データ定義）、DML（データ操作）、JOIN、集約関数（GROUP BY/HAVING）、サブクエリ
+テスト（STEP7テスト）： 4つのテーブルを用いた複雑なデータ抽出クエリ20問（test_exist = TRUE）
+STEP 12：Laravel フレームワーク
+所要時間 (required_time)： 40時間
+学習内容： MVCアーキテクチャ、マイグレーション、EloquentによるCRUD操作、メール送信
+STEP 13：実務案件課題（簡易ECサイト開発）
+所要時間 (required_time)： 50時間
+学習内容： 全13画面の新規構築、コーディング規約の遵守、Sanctumを用いたAPI実装とPostman検証
+
+Ⅳ. 上流工程（設計）フェーズ（計 110時間）
+STEP 14：基本設計
+所要時間 (required_time)： 50時間
+学習内容： 要件定義（ユーザー要件のシステム化）、基本設計書の作成（機能・画面一覧、画面遷移、ER図、非機能要件）
+STEP 15：詳細設計
+所要時間 (required_time)： 60時間
+学習内容： カラム・インデックス設計、画面コンポーネント定義、機能設計（IPO：Input-Process-Output）、API詳細設計
+
+Ⅴ. 実務開発・品質保証（テスト）フェーズ（計 325時間）
+STEP 16：チーム開発（実務改修・新規開発）
+所要時間 (required_time)： 200時間
+学習内容： 既存の「CyTech管理システム」へのチーム開発。作業ブランチ命名規則、PRテンプレートに準拠した改修課題、および新規設計書に基づく「一からの画面追加開発」
+STEP 17：ソフトウェアテスト（単体・結合・総合）
+所要時間 (required_time)： 125時間
+学習内容：
+手動テスト： 単体テスト仕様書作成、エビデンス収集、バグ票作成
+自動テスト： PHPUnitを用いたAAAパターンによるユニットテストコード記述（Mockeryによるモック/スタブ）
+結合テスト： シナリオテストの作成、チーム内での相互テスト（他人の機能をテスト）
+システムテスト： 本番同様の環境での機能・非機能要件（セキュリティや負荷など）の検証計画
+
+📊 カリキュラム全体の総括
+総学習ステップ数： 17ステップ
+総目安学習時間 (required_time 合計)： 750時間
+
+
